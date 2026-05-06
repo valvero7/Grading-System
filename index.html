@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Your Grade!</title>
+</head>
+<body>
+    <script>
+        let Marks = Number(prompt("Enter Your Percentage"));
+        let grade;
+
+        if(Marks < 0 || Marks > 100){
+            grade = "Invalid Number";
+        }
+        
+        else if(Marks >= 90){
+            grade = "A+";
+        }
+        else if(Marks >= 80){
+            grade = "A";
+        }
+        else if(Marks >= 70){
+            grade = "B";
+        }
+        else if(Marks >= 60){
+            grade = "C";
+        }
+        else if(Marks >= 50){
+            grade = "D";
+        }
+        else{
+            grade = "YOU SHALL NOT PASS..! (Fail)";
+        }
+
+        console.log("Grade:", grade);
+    </script>
+</body>
+</html>
